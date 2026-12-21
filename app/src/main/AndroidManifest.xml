@@ -79,6 +79,16 @@
             </intent-filter>
         </activity-alias>
 
+        <!-- Independent YSuite entry; not controlled by launcher icon visibility. -->
+        <activity-alias android:name=".YCommonPluginEntry" android:targetActivity=".icons.LauncherEntryActivity" android:enabled="true" android:exported="true">
+            <meta-data android:name="com.yagay.ycommon.PLUGIN_ID" android:value="nextep" />
+            <meta-data android:name="com.yagay.ycommon.PLUGIN_PROTOCOL" android:value="1" />
+            <intent-filter>
+                <action android:name="com.yagay.ycommon.PLUGIN_ENTRY" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+
         <activity-alias
             android:name=".icons.SpringLauncher"
             android:enabled="false"
