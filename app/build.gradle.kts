@@ -48,3 +48,6 @@ dependencies {
     implementation("cn.6tail:lunar:1.7.7")
     testImplementation("junit:junit:4.13.2")
 }
+
+// Shared independent-app runtime (locked YCommon source, existing app identity retained).
+apply(from = rootProject.file("gradle/ycommon-runtime.gradle"))

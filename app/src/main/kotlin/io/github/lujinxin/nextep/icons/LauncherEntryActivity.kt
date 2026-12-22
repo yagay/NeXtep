@@ -7,6 +7,10 @@ import io.github.lujinxin.nextep.config.MainActivity
 
 /** An alias can be disabled without closing the settings task that it opens. */
 class LauncherEntryActivity : Activity() {
+    override fun attachBaseContext(base: android.content.Context) {
+        super.attachBaseContext(com.yagay.common.sdk.plugin.YPluginRuntime.wrap(base))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         startActivity(Intent(this, MainActivity::class.java).addFlags(
